@@ -1,16 +1,31 @@
-# React + Vite
+# 🥕 Veggies.ge
+Fresh, locally sourced, and organic vegetables delivered straight from the farm to your doorstep in Georgia.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+veggies.ge is a premium online vegetable shop dedicated to bringing the finest harvest from Georgia's fertile regions directly to your kitchen. We bridge the gap between local farmers and urban households, ensuring you get peak-season produce without the middleman delay.
 
-Currently, two official plugins are available:
+# 🌟 What We Offer
+Farm-to-Table Freshness: Our produce is harvested daily and packed with care to ensure it arrives at your doorstep crisp and full of flavor.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+100% Organic & Local: We partner with trusted local Georgian farmers who prioritize sustainable and organic growing practices.
 
-## React Compiler
+Custom Subscription Boxes: Save time with our curated weekly or bi-weekly veggie boxes, tailored for healthy lifestyles (like our Salad Essentials or traditional Georgian Feast boxes).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Full Transparency: Know exactly where your food comes from. Every product page highlights the specific region and farm that grew your vegetables.
 
-## Expanding the ESLint configuration
+Seamless Shopping: A smooth, user-friendly online experience with reliable, same-day delivery options across the city.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# 🥗 Our Product Range
+Daily Greens: Fresh spinach, cilantro, parsley, and crisp lettuce.
+
+Seasonal Staples: Juicy Kakhetian tomatoes, crisp cucumbers, local potatoes, and vibrant peppers.
+
+Root Vegetables: Farm-fresh carrots, beets, and onions packed with nutrients.
+
+Specialty Herbs: Authentic Georgian mountain herbs to elevate your home cooking.
+
+# 📞 Contact & Orders
+Website: https://veggies.ge
+
+Customer Support: veggiesge@gmail.com
+
+Delivery Hours: Monday – Sunday, 08:00-20:00
